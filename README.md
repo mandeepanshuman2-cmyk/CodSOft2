@@ -4,6 +4,11 @@ Welcome to my portfolio of Python projects completed during the **CODSOFT Python
 
 ---
 
+🚀 **Live Interactive Web Dashboard**: [cod-s-oft-2--mandeepanshuman.replit.app](https://cod-s-oft-2--mandeepanshuman.replit.app)  
+*(Run, test, and experience all three applications directly inside your web browser!)*
+
+---
+
 ## 📂 Repository Structure
 
 ```
